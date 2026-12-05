@@ -1,0 +1,333 @@
+{
+  "team": {
+    "title": "मेरा नेटवर्क",
+    "subtitle_one": "{{value}} मेंबर · {{paid}} पेड",
+    "subtitle_other": "{{value}} मेंबर · {{paid}} पेड"
+  },
+  "summary": {
+    "label": "मेरी डाउनलाइन संख्या",
+    "thisWeek_one": "इस हफ़्ते +{{count}} जुड़ा",
+    "thisWeek_other": "इस हफ़्ते +{{count}} जुड़े",
+    "noneThisWeek": "इस हफ़्ते कोई नया नहीं जुड़ा",
+    "leftCount": "लेफ़्ट काउंट",
+    "rightCount": "राइट काउंट",
+    "confirmLeft": "कन्फ़र्म लेफ़्ट काउंट",
+    "confirmRight": "कन्फ़र्म राइट काउंट",
+    "totalCount": "कुल काउंट",
+    "totalConfirm": "कुल कन्फ़र्म",
+    "unpaid": "अनपेड"
+  },
+  "legs": {
+    "title": "लेग बैलेंस",
+    "left": "बायाँ लेग",
+    "right": "दायाँ लेग",
+    "balanced": "बराबर",
+    "weakerLeft": "बायाँ लेग कमज़ोर",
+    "weakerRight": "दायाँ लेग कमज़ोर",
+    "barLabel": "बायाँ लेग {{left}} PV, दायाँ लेग {{right}} PV",
+    "matchedKey": "मैच्ड {{pv}}",
+    "carryKey": "कैरी फ़ॉरवर्ड {{pv}}",
+    "tableCaption": "बाएँ और दाएँ लेग की तुलना",
+    "metric": "माप",
+    "rows": {
+      "members": "मेंबर",
+      "active": "सक्रिय",
+      "carry": "कैरी फ़ॉरवर्ड PV"
+    },
+    "tip": "आपका {{side}} लेग {{pv}} PV पीछे है, इसलिए जब तक यह बराबर नहीं आता, मैच्ड PV {{matched}} पर ही रहेगा।",
+    "tipNear": "लगभग बराबर — आपका {{side}} लेग सिर्फ़ {{pv}} PV पीछे है, और इसमें जुड़ा हर PV मैच्ड PV को {{matched}} से ऊपर ले जाएगा।",
+    "tipEven": "दोनों लेग {{pv}} PV पर बराबर हैं — अब किसी भी तरफ़ का नया PV गिना जाएगा।",
+    "addTo": "मेंबर जोड़ें ({{side}} लेग)"
+  },
+  "explore": {
+    "label": "टीम टूल्स",
+    "tree": "ट्री व्यू",
+    "treeSub": "बायाँ {{left}} · दायाँ {{right}}",
+    "rank": "रैंक",
+    "rankSub": "{{rank}} तक {{pct}}% सफ़र पूरा",
+    "rankLabel": "{{rank}} तक {{pct}}%",
+    "generationSub": "स्पॉन्सर लाइन · लेवल-वार काउंट"
+  },
+  "invite": {
+    "title": "अपनी टीम बढ़ाएँ",
+    "body": "किसी को ख़ुद रजिस्टर करें, या अपना जॉइनिंग लिंक शेयर करें — इससे जो भी जुड़ेगा, वह आपके नीचे लगेगा।",
+    "copy": "लिंक कॉपी करें",
+    "copied": "लिंक कॉपी हो गया",
+    "demoNote": "इस लिंक से जुड़ने वाला हर व्यक्ति आपके नीचे आएगा।",
+    "add": "मेंबर जोड़ें",
+    "share": "जॉइनिंग लिंक शेयर करें",
+    "shareShort": "लिंक शेयर करें",
+    "shareTitle": "मेरी श्रीनिवास टीम से जुड़ें",
+    "shareText": "श्रीनिवास पर मेरी टीम से जुड़ें। मेरी मेंबर ID {{id}} है।"
+  },
+  "share": {
+    "copyFailed": "कॉपी नहीं हो पाया। फिर से कोशिश करें।",
+    "copiedInstead": "यहाँ शेयर नहीं हो सकता — इसलिए कॉपी कर दिया।"
+  },
+  "list": {
+    "title": "मेरी डाउनलाइन",
+    "results_one": "{{value}} मेंबर",
+    "results_other": "{{value}} मेंबर",
+    "searchLabel": "अपनी डाउनलाइन में खोजें",
+    "searchPlaceholder": "नाम, मेंबर ID या शहर",
+    "sideLabel": "लेग",
+    "all": "सभी",
+    "filtersLabel": "मेंबर फ़िल्टर करें",
+    "directs": "मेरे डायरेक्ट",
+    "level": "लेवल {{level}}",
+    "direct": "डायरेक्ट",
+    "emptyTitle": "कोई मेंबर नहीं मिला",
+    "emptyBody": "कोई दूसरा नाम या ID आज़माएँ, या फ़िल्टर हटाएँ।",
+    "clearFilters": "फ़िल्टर हटाएँ",
+    "noTeamTitle": "अभी कोई टीम नहीं",
+    "noTeamBody": "दोनों लेग बनाना शुरू करने के लिए अपना पहला मेंबर जोड़ें।",
+    "doj": "DOJ",
+    "confirmDate": "कन्फ़र्म तारीख़",
+    "position": "पोज़िशन {{side}}",
+    "sponsorId": "स्पॉन्सर {{id}}",
+    "upgraded": "अपग्रेड किया"
+  },
+  "tree": {
+    "title": "ट्री व्यू",
+    "you": "आप",
+    "trail": "ट्री का रास्ता",
+    "canvasLabel": "बाइनरी ट्री",
+    "viewingSelf_one": "आपकी टीम · आपके नीचे {{value}} मेंबर",
+    "viewingSelf_other": "आपकी टीम · आपके नीचे {{value}} मेंबर",
+    "viewing_one": "{{name}} की टीम · {{value}} मेंबर",
+    "viewing_other": "{{name}} की टीम · {{value}} मेंबर",
+    "focusLabel": "{{name}}, {{status}}। डिटेल देखें",
+    "nodeLabel": "{{name}}, {{status}}। इनकी टीम देखें",
+    "openSpot": "खाली जगह",
+    "openSpotLegend": "खाली जगह",
+    "openLabel": "{{name}} के नीचे खाली जगह ({{side}}) — यहाँ मेंबर जोड़ें",
+    "more_one": "नीचे {{value}} और",
+    "more_other": "नीचे {{value}} और",
+    "moreLabel_one": "{{name}} के नीचे {{count}} और मेंबर",
+    "moreLabel_other": "{{name}} के नीचे {{count}} और मेंबर",
+    "below_one": "नीचे {{count}} मेंबर",
+    "below_other": "नीचे {{count}} मेंबर",
+    "legCounts": "बाएँ {{left}}, दाएँ {{right}}",
+    "legend": "संकेत",
+    "hint": "किसी मेंबर की टीम देखने के लिए टैप करें। डिटेल के लिए दबाकर रखें।",
+    "focusHere": "यहाँ फ़ोकस करें",
+    "viewProfile": "प्रोफ़ाइल देखें",
+    "myProfile": "मेरी प्रोफ़ाइल",
+    "position": "पोज़िशन",
+    "positionValue": "लेवल {{level}} · {{side}} लेग",
+    "city": "शहर",
+    "joined": "जुड़ने की तारीख़",
+    "stat": {
+      "pv": "PV",
+      "bv": "BV",
+      "left": "बायाँ",
+      "right": "दायाँ",
+      "below": "नीचे"
+    }
+  },
+  "member": {
+    "title": "मेंबर",
+    "notFoundTitle": "मेंबर नहीं मिला",
+    "notFoundBody": "आपकी टीम में {{id}} ID वाला कोई मेंबर नहीं है।",
+    "backToTeam": "टीम पर वापस जाएँ",
+    "positionTitle": "टीम में जगह",
+    "chainLabel_one": "आपसे {{count}} लेवल नीचे ({{side}} लेग)",
+    "chainLabel_other": "आपसे {{count}} लेवल नीचे ({{side}} लेग)",
+    "positionBody_one": "{{name}} सीधे आपके नीचे हैं ({{side}} लेग)।",
+    "positionBody_other": "{{name}} आपसे {{count}} लेवल नीचे हैं ({{side}} लेग)।",
+    "showInTree": "ट्री में देखें",
+    "sponsorYou": "आप",
+    "sponsorUnknown": "अनजान मेंबर",
+    "copyId": "मेंबर ID कॉपी करें",
+    "stat": {
+      "pv": "PV",
+      "level": "लेवल",
+      "leg": "पोज़िशन"
+    },
+    "rows": {
+      "city": "शहर",
+      "sponsor": "स्पॉन्सर",
+      "phone": "मोबाइल",
+      "status": "स्टेटस",
+      "joiningPackage": "जॉइनिंग पैकेज",
+      "currentPackage": "करंट पैकेज",
+      "doj": "DOJ",
+      "confirmDate": "कन्फ़र्म तारीख़"
+    },
+    "contact": "संपर्क",
+    "call": "कॉल करें",
+    "whatsapp": "WhatsApp",
+    "purchaseTitle": "पैकेज और स्टेटस",
+    "notConfirmed": "अभी कन्फ़र्म नहीं"
+  },
+  "join": {
+    "title": "साइन अप",
+    "packages": {
+      "starter-kit": {
+        "name": "E-20 Petrol 50 ml × 10",
+        "note": "एक गाड़ी के लिए Bio-Mileager ट्रायल पैक।"
+      },
+      "business-kit": {
+        "name": "Advance Diesel 250 ml × 4",
+        "note": "कुछ ग्राहकों को दिखाने लायक Bio-Mileager।"
+      },
+      "pro-kit": {
+        "name": "E-20 Petrol + Diesel Mix",
+        "note": "रिटेल शुरू करने के लिए Bio-Mileager का बल्क स्टॉक।"
+      },
+      "package-1": {
+        "name": "PACKAGE 1",
+        "note": "मुफ़्त पैकेज, जिस पर हर मेंबर किट खरीदने से पहले रजिस्टर होता है।"
+      }
+    },
+    "success": {
+      "title": "{{name}} रजिस्टर हो गए!",
+      "body": "{{name}} अब आपकी टीम में हैं ({{side}} लेग)।",
+      "idLabel": "ID / यूज़रनेम",
+      "pending": "अनपेड",
+      "next": "ये PACKAGE 1 पर शुरू करेंगे। जॉइनिंग किट लेने पर PV जुड़ेगा: 0.5, 1 या 2 PV।",
+      "shareTitle": "आपकी श्रीनिवास मेंबर ID",
+      "shareText": "टीम में स्वागत है, {{name}}! आपकी मेंबर ID {{id}} है।",
+      "another": "एक और जोड़ें",
+      "viewTeam": "टीम देखें"
+    },
+    "heading": "रजिस्टर",
+    "register": "रजिस्टर",
+    "sponsor": {
+      "title": "स्पॉन्सर जानकारी",
+      "id": "स्पॉन्सर ID",
+      "idHint": "SI के बाद 7 अंक",
+      "name": "स्पॉन्सर का नाम",
+      "isYou": "{{name}} (आप)",
+      "notFound": "इस ID का कोई मेंबर नहीं है",
+      "position": "पोज़िशन",
+      "positions": {
+        "left": "एक्सट्रीम लेफ्ट",
+        "right": "एक्सट्रीम राइट"
+      },
+      "positionHint": "ये इस लेग के सबसे आख़िरी छोर पर, पहले से मौजूद सभी के नीचे लगेंगे।",
+      "legStats_one": "इस लेग में: {{value}} मेंबर · {{pv}} PV",
+      "legStats_other": "इस लेग में: {{value}} मेंबर · {{pv}} PV",
+      "change": "बदलें"
+    },
+    "personal": {
+      "title": "आपकी व्यक्तिगत जानकारी",
+      "titleField": "टाइटल",
+      "selectTitle": "टाइटल चुनें",
+      "titles": {
+        "mr": "श्री",
+        "mrs": "श्रीमती",
+        "ms": "सुश्री",
+        "dr": "डॉ."
+      },
+      "gender": "लिंग",
+      "genders": {
+        "male": "पुरुष",
+        "female": "महिला",
+        "transgender": "ट्रांसजेंडर"
+      },
+      "firstName": "पहला नाम",
+      "lastName": "उपनाम",
+      "dob": "जन्म तिथि",
+      "day": "दिन",
+      "month": "महीना",
+      "year": "साल",
+      "email": "ईमेल",
+      "phone": "फ़ोन",
+      "phoneHint": "इनका लॉगिन OTP यहाँ आएगा।"
+    },
+    "address": {
+      "title": "आपका पता",
+      "address": "पता",
+      "landmark": "लोकेशन / लैंडमार्क",
+      "pincode": "पिन कोड",
+      "country": "देश",
+      "selectCountry": "देश चुनें",
+      "state": "राज्य",
+      "selectState": "राज्य चुनें",
+      "city": "शहर",
+      "selectCity": "शहर चुनें"
+    },
+    "nominee": {
+      "title": "नॉमिनी जानकारी",
+      "name": "नॉमिनी का नाम",
+      "dob": "नॉमिनी की जन्म तिथि",
+      "relation": "नॉमिनी से रिश्ता",
+      "selectRelation": "रिश्ता चुनें"
+    },
+    "password": {
+      "title": "आपका पासवर्ड",
+      "password": "पासवर्ड",
+      "confirm": "पासवर्ड दोबारा डालें",
+      "hint": "कम से कम {{min}} अक्षर। इसी से ये लॉगिन करेंगे।",
+      "show": "पासवर्ड दिखाएँ",
+      "hide": "पासवर्ड छिपाएँ"
+    },
+    "privacy": {
+      "accept": "मैं प्राइवेसी पॉलिसी स्वीकार करता/करती हूँ",
+      "read": "(पढ़ें)",
+      "title": "प्राइवेसी पॉलिसी",
+      "body1": "इस फ़ॉर्म की जानकारी से मेंबर का अकाउंट बनता है, उनका KYC जाँचा जाता है, कमीशन उनके बैंक खाते में भेजा जाता है और क़ानून के अनुसार TDS काटा जाता है।",
+      "body2": "पूरी पॉलिसी श्रीनिवास इनोवेशन्स प्रा. लि. अपनी वेबसाइट पर प्रकाशित करती है।"
+    }
+  },
+  "rank": {
+    "title": "रैंक",
+    "hero": {
+      "left": "बायाँ PV",
+      "right": "दायाँ PV",
+      "matched": "मैच्ड PV",
+      "next": "अगली रैंक",
+      "ringLabel": "अगली रैंक तक {{pct}}% पूरा",
+      "toRank": "{{rank}} तक",
+      "top": "टॉप रैंक",
+      "topBody": "आप सबसे ऊँची रैंक पर पहुँच गए हैं।",
+      "toGo": "{{pv}} मैच्ड PV और चाहिए",
+      "of": "{{target}} में से {{now}} मैच्ड PV",
+      "unlocks": "{{rank}} रिवॉर्ड: {{reward}}"
+    },
+    "reward": {
+      "cash": "{{amount}} कैश बोनस",
+      "gadget": "स्मार्टफ़ोन",
+      "trip": "हॉलिडे ट्रिप",
+      "vehicle": "कार"
+    },
+    "explain": {
+      "title": "मैच्ड PV कैसे गिना जाता है",
+      "chartLabel": "बायाँ लेग {{left}} PV, दायाँ लेग {{right}} PV। मैच्ड: {{matched}} PV।",
+      "matched": "मैच्ड · {{pv}} PV",
+      "step1": "किसी लेग में हर जॉइनिंग या अपग्रेड पैकेज उसी लेग में PV जोड़ता है। रीपर्चेज़ पर PV नहीं, BV मिलता है।",
+      "step2": "सिर्फ़ छोटा लेग गिना जाता है — अभी यह आपका {{side}} लेग है, इसलिए आपके पास {{pv}} मैच्ड PV है।",
+      "step3": "बड़े लेग का बचा PV ख़त्म नहीं होता। दूसरा लेग बराबर आने तक यह कैरी फ़ॉरवर्ड होता रहता है।"
+    },
+    "ladder": {
+      "title": "रैंक की सीढ़ी",
+      "reached_one": "{{total}} में से {{count}} हासिल",
+      "reached_other": "{{total}} में से {{count}} हासिल",
+      "achieved": "हासिल",
+      "current": "मौजूदा",
+      "toGo": "{{pv}} PV बाकी",
+      "requires": "{{pv}} मैच्ड PV",
+      "start": "शुरुआती रैंक",
+      "worth": "क़ीमत {{amount}}"
+    }
+  },
+  "payment": {
+    "paid": "पेड",
+    "unpaid": "अनपेड"
+  },
+  "generation": {
+    "title": "जनरेशन डाउनलाइन",
+    "subtitle": "आपकी स्पॉन्सर लाइन के सभी मेंबर। लेवल 1 में वे हैं जिन्हें आपने ख़ुद जोड़ा, लेवल 2 में वे जिन्हें उन्होंने जोड़ा, और इसी तरह आगे।",
+    "downline": "डाउनलाइन",
+    "confirmDownline": "कन्फ़र्म डाउनलाइन",
+    "unpaid": "अनपेड",
+    "levelWise": "लेवल-वार काउंट",
+    "level": "लेवल",
+    "totalCount": "कुल काउंट",
+    "confirmedCount": "कन्फ़र्म काउंट",
+    "total": "कुल",
+    "listLabel": "जनरेशन लेवल के हिसाब से मेंबर",
+    "groupCount": "{{total}} · {{confirmed}} कन्फ़र्म"
+  }
+}
