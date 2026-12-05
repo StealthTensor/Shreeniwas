@@ -1,0 +1,69 @@
+{
+  "list": {
+    "title": "Invoices",
+    "subtitle": "Tax invoices for your shipped and delivered orders.",
+    "aria": "Invoice {{number}}, {{amount}}",
+    "empty": "No invoices yet",
+    "emptyBody": "An invoice is raised as soon as an order is packed.",
+    "toOrders": "View orders",
+    "note": "An invoice is raised when the order is packed, so a just-placed order shows up here a day later."
+  },
+  "fields": {
+    "invoiceNo": "Invoice No.",
+    "invoiceDate": "Invoice Date",
+    "orderNo": "Order No.",
+    "orderDate": "Order Date",
+    "payment": "Payment",
+    "placeOfSupply": "Place of supply",
+    "billTo": "Bill to"
+  },
+  "payment": {
+    "upi": "UPI"
+  },
+  "doc": {
+    "label": "Tax invoice {{number}}",
+    "title": "Tax Invoice",
+    "state": "State code {{code}}",
+    "supply": "Maharashtra ({{code}})",
+    "memberId": "Member ID",
+    "mobile": "Mobile",
+    "inclusive": "Prices include GST.",
+    "computer": "This is a computer-generated invoice and needs no signature."
+  },
+  "items": {
+    "caption": "Items billed",
+    "item": "Item",
+    "qty": "Qty",
+    "rate": "Rate",
+    "amount": "Amount",
+    "hsn": "HSN {{code}}",
+    "bv": "{{value}} BV",
+    "totalBv": "Total BV {{value}}"
+  },
+  "totals": {
+    "taxable": "Taxable value",
+    "cgst": "CGST @ {{pct}}%",
+    "sgst": "SGST @ {{pct}}%",
+    "total": "Total (incl. GST)",
+    "inWords": "Amount in words"
+  },
+  "actions": {
+    "print": "Print",
+    "order": "Order details",
+    "all": "All invoices",
+    "view": "View invoice"
+  },
+  "notReady": {
+    "title": "Invoice not ready yet",
+    "body": "It is raised when your order is packed. Check back after that."
+  },
+  "notFound": {
+    "title": "Invoice not found",
+    "body": "Check the link, or open the list of all your invoices."
+  },
+  "order": {
+    "title": "Tax invoice",
+    "pending": "The invoice is raised when your order is packed.",
+    "link": "Invoices for all your orders"
+  }
+}

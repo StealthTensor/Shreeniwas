@@ -1,0 +1,432 @@
+{
+  "title": "My Account",
+  "copyFailed": "Couldn't copy. Long-press the text to select it instead.",
+  "card": {
+    "label": "Member card",
+    "member": "Member",
+    "open": "Show member pass for {{name}}",
+    "copyId": "Copy member ID",
+    "idCopied": "Member ID copied",
+    "since": "Member since",
+    "sponsor": "Sponsor",
+    "showPass": "Show pass"
+  },
+  "pass": {
+    "title": "Member pass",
+    "subtitle": "Show this at events and offices for quick check-in.",
+    "scan": "Scan to verify membership",
+    "brightness": "Turn up screen brightness for faster scanning.",
+    "demo": "Personal pass · do not share"
+  },
+  "kycStrip": {
+    "verified": {
+      "title": "KYC verified",
+      "body": "Payouts are enabled · {{done}} of {{total}} documents"
+    },
+    "pending": {
+      "title": "KYC under review",
+      "body": "Payouts start as soon as it's approved"
+    },
+    "rejected": {
+      "title": "KYC needs attention",
+      "body": "Re-upload the rejected document to get paid"
+    },
+    "not_submitted": {
+      "title": "Complete your KYC",
+      "body": "Payouts stay on hold until KYC is verified"
+    },
+    "action": "Complete"
+  },
+  "groups": {
+    "membership": "Membership",
+    "preferences": "Preferences",
+    "help": "Help",
+    "session": "Session"
+  },
+  "rows": {
+    "profile": "Member Info",
+    "kyc": "KYC Documents",
+    "bank": "Bank account",
+    "nominee": "Nominee",
+    "language": "Language",
+    "appearance": "Appearance",
+    "support": "Tickets",
+    "news": "News / Events",
+    "signOut": "Sign out",
+    "password": "Change Password",
+    "invoices": "Invoices",
+    "idCard": "ID Card"
+  },
+  "rowSub": {
+    "kyc": "{{done}} of {{total}} verified",
+    "openTickets_one": "{{count}} open",
+    "openTickets_other": "{{count}} open",
+    "upcoming_one": "{{count}} upcoming",
+    "upcoming_other": "{{count}} upcoming",
+    "signOut": "Sign back in any time with your member ID",
+    "password": "Same password as the website",
+    "invoices_one": "{{count}} invoice",
+    "invoices_other": "{{count}} invoices",
+    "idCard": "Print or save as PDF"
+  },
+  "signOut": {
+    "title": "Sign out?",
+    "body": "You'll need a fresh one-time code to sign in again.",
+    "confirm": "Sign out"
+  },
+  "footer": {
+    "version": "Version {{version}}",
+    "demo": "Save Fuel | Save Energy | Save Nation!"
+  },
+  "relation": {
+    "spouse": "Spouse",
+    "son": "Son",
+    "daughter": "Daughter",
+    "father": "Father",
+    "mother": "Mother",
+    "brother": "Brother",
+    "sister": "Sister"
+  },
+  "gender": {
+    "male": "Male",
+    "female": "Female",
+    "other": "Other"
+  },
+  "package": {
+    "starter-kit": "E-20 Petrol 50 ml × 10",
+    "business-kit": "Advance Diesel 250 ml × 4",
+    "pro-kit": "E-20 Petrol + Diesel Mix"
+  },
+  "profile": {
+    "title": "Member Info",
+    "personal": "Personal details",
+    "name": "Full name",
+    "phone": "Mobile",
+    "email": "Email",
+    "notAdded": "Not added",
+    "gender": "Gender",
+    "dob": "Date of birth",
+    "membership": "Membership",
+    "memberId": "Member ID",
+    "joined": "Joined",
+    "activated": "Activated",
+    "package": "Joining package",
+    "sponsor": "Sponsor",
+    "placement": "Upline",
+    "leg": {
+      "left": "Left leg",
+      "right": "Right leg"
+    },
+    "address": "Address",
+    "editNote": "These details are locked to match your KYC. To change any of them, raise a ticket and our team will update it.",
+    "editViaSupport": "Request a change"
+  },
+  "kyc": {
+    "title": "KYC Documents",
+    "overall": "Verification",
+    "progress": "{{done}} of {{total}} documents verified",
+    "state": {
+      "complete": {
+        "title": "KYC complete",
+        "body": "All {{total}} documents verified"
+      },
+      "review": {
+        "title": "Under review",
+        "body": "{{done}} of {{total}} verified · we'll notify you"
+      },
+      "action": {
+        "title": "Action needed",
+        "body": "{{done}} of {{total}} verified"
+      }
+    },
+    "why": "Payouts go only to verified members — PAN is needed to deduct TDS correctly.",
+    "documents": "Documents",
+    "updated": "Updated {{date}}",
+    "notUploaded": "Not uploaded",
+    "noNumber": "No number on file",
+    "empty": "No documents required",
+    "privacy": "Numbers are masked. Full documents are seen only by the verification team.",
+    "docs": {
+      "pan": {
+        "title": "PAN card",
+        "hint": "Needed for TDS on your income."
+      },
+      "aadhaar": {
+        "title": "Aadhaar",
+        "hint": "Confirms your identity and address."
+      },
+      "bank_proof": {
+        "title": "Bank proof",
+        "hint": "Cancelled cheque or passbook front page."
+      },
+      "photo": {
+        "title": "Photo",
+        "hint": "A clear, recent photo of your face."
+      }
+    },
+    "sheet": {
+      "verifiedNote": "This document is verified. Replace it only if your details have changed — it will go back for review.",
+      "pendingNote": "Our team is reviewing this document. You'll get a notification once it's done.",
+      "replace": "Replace",
+      "camera": "Take a photo",
+      "cameraBody": "Use your phone camera",
+      "file": "Choose a file",
+      "fileBody": "JPG, PNG or PDF",
+      "tips": {
+        "corners": "All four corners visible, nothing cut off",
+        "glare": "No glare or blur — text must be readable",
+        "size": "Up to 5 MB"
+      },
+      "demoNote": "Only the KYC team sees your documents.",
+      "size": "{{size}} MB",
+      "uploading": "Uploading securely…",
+      "doneTitle": "Submitted for review",
+      "doneBody": "We usually verify within 2 working days. You'll get a notification."
+    }
+  },
+  "bank": {
+    "title": "Bank account",
+    "cardLabel": "Payout bank account",
+    "savings": "Savings account",
+    "verified": "Verified",
+    "unverified": "Not verified",
+    "account": "Account number",
+    "accountEnding": "Account ending {{last4}}",
+    "holder": "Account holder",
+    "ifsc": "IFSC",
+    "copyIfsc": "Copy IFSC",
+    "ifscCopied": "IFSC copied",
+    "payouts": "Payouts",
+    "schedule": "Schedule",
+    "scheduleValue": "Daily: today's business is paid to this account next day",
+    "next": "Next payout",
+    "deductions": "Deductions",
+    "deductionsValue": "TDS {{tds}} + admin {{admin}}",
+    "credit": "Bank credit",
+    "creditValue": "Within 1–2 working days",
+    "change": "Change bank account",
+    "changeNote": "For your safety, bank changes are verified by our team before the next payout."
+  },
+  "nominee": {
+    "title": "Nominee",
+    "subtitle": "The person who receives your earnings if something happens to you.",
+    "age_one": "{{count}} yr",
+    "age_other": "{{count}} yrs",
+    "name": "Full name",
+    "namePlaceholder": "As on their ID",
+    "relation": "Relation",
+    "dob": "Date of birth",
+    "saved": "Nominee updated",
+    "why": "Keep this current. Your pending income goes to your nominee.",
+    "errors": {
+      "dob": "Enter a valid date of birth.",
+      "dobFuture": "Date of birth can't be in the future.",
+      "nameLong": "Keep the name under 60 characters.",
+      "summary": "Please fix the highlighted fields."
+    }
+  },
+  "language": {
+    "title": "Language",
+    "subtitle": "Applies instantly across the app.",
+    "preview": "Preview",
+    "sample": "Your next payout of {{amount}} is due on {{date}}.",
+    "choose": "Choose language",
+    "digits": "Amounts and numbers always use 0–9 digits, in every language."
+  },
+  "appearance": {
+    "title": "Appearance",
+    "theme": "Theme",
+    "autoNote": "Auto follows your phone's light or dark setting.",
+    "privacy": "Privacy",
+    "hideBalance": "Hide balance",
+    "hideBalanceBody": "Show ₹ •••• instead of amounts on Home.",
+    "motion": "Motion",
+    "reducedOn": "Reduce motion is on",
+    "reducedOff": "Full motion",
+    "reducedBody": "Animations follow your device's Reduce motion setting. Turn it on in your phone's accessibility settings to keep the screen still."
+  },
+  "support": {
+    "title": "Tickets",
+    "heroTitle": "How can we help?",
+    "heroBody": "Raise a ticket — most get a reply within 24 hours.",
+    "newTicket": "New ticket",
+    "yourTickets": "Your tickets",
+    "openCount_one": "{{count}} open",
+    "openCount_other": "{{count}} open",
+    "empty": "No tickets yet",
+    "emptyBody": "When you raise one, you can follow the replies here.",
+    "faqTitle": "Common questions",
+    "contactTitle": "Other ways to reach us",
+    "notInDemo": "Coming soon",
+    "contact": {
+      "call": {
+        "title": "Call the helpline",
+        "body": "Mon–Sat · 9 AM – 7 PM"
+      },
+      "whatsapp": {
+        "title": "Chat on WhatsApp",
+        "body": "Replies during office hours"
+      },
+      "email": {
+        "title": "Email support",
+        "body": "Reply within 2 working days"
+      }
+    }
+  },
+  "faq": {
+    "payoutDay": {
+      "q": "When do I get my payout?",
+      "a": "Payouts are daily: business done today is paid to your bank the next day. It usually reflects within 24 hours."
+    },
+    "deductions": {
+      "q": "Why is the amount less than my income?",
+      "a": "10% is deducted from every payout (TDS against your PAN plus admin charges). Open View Statement on any payout in the Commission Ledger to see the full breakdown."
+    },
+    "kycWhy": {
+      "q": "Why do I need KYC?",
+      "a": "Payouts can only be sent to verified members. PAN is needed for TDS, and bank proof makes sure the money reaches the right account."
+    },
+    "orderTrack": {
+      "q": "How do I track my order?",
+      "a": "Open Shop → Orders to see the status of every order. Most orders ship within 2 days and arrive in 3–5 days."
+    },
+    "joinNew": {
+      "q": "How do I add a new member?",
+      "a": "Tap Add member on Home, fill in their details and choose the left or right leg. They get an SMS to finish signing up."
+    },
+    "pvBv": {
+      "q": "What are PV and BV?",
+      "a": "PV (point value) counts toward your rank and matching. BV (business volume) is used to calculate income. Every product shows both."
+    }
+  },
+  "category": {
+    "payout": {
+      "label": "Payout",
+      "hint": "Payouts, TDS, income",
+      "prompt": "Mention the date and amount of the payout."
+    },
+    "kyc": {
+      "label": "KYC",
+      "hint": "Documents, verification",
+      "prompt": "Tell us which document and what went wrong."
+    },
+    "order": {
+      "label": "Order",
+      "hint": "Delivery, damage, returns",
+      "prompt": "Include your order number, like ORD-24291."
+    },
+    "account": {
+      "label": "Account",
+      "hint": "Profile, bank, nominee",
+      "prompt": "Tell us what should change and why."
+    },
+    "other": {
+      "label": "Something else",
+      "hint": "Anything not listed above",
+      "prompt": "Describe what you need in a sentence or two."
+    }
+  },
+  "ticketStatus": {
+    "open": "Open",
+    "in_progress": "In progress",
+    "resolved": "Resolved"
+  },
+  "newTicket": {
+    "title": "Add New Ticket",
+    "subtitle": "We'll reply right here, usually within 24 hours.",
+    "category": "What is it about?",
+    "subject": "Subject",
+    "subjectPlaceholder": "A short summary",
+    "body": "Describe the issue",
+    "bodyPlaceholder": "What happened, and when?",
+    "counter": "{{count}}/{{max}}",
+    "privacy": "Never share your OTP, PIN or full card numbers in a ticket.",
+    "submit": "Submit ticket",
+    "created": "Ticket {{id}} created",
+    "errors": {
+      "category": "Choose a category."
+    }
+  },
+  "ticket": {
+    "title": "Ticket",
+    "opened": "Opened {{date}}",
+    "thread": "Conversation",
+    "agent": "Shreeniwas Support",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "sending": "Sending…",
+    "reply": "Reply",
+    "placeholder": "Write a reply…",
+    "send": "Send reply",
+    "failed": "Couldn't send. Your message is back in the box.",
+    "resolvedNote": "Marked resolved. You can still add a message.",
+    "notFound": "Ticket not found",
+    "notFoundBody": "It may have been closed, or the link is wrong.",
+    "backToSupport": "Back to support"
+  },
+  "news": {
+    "title": "News / Events",
+    "filter": "Show",
+    "all": "All",
+    "events": "Events",
+    "news": "News",
+    "upcoming": "Upcoming events",
+    "latest": "Latest news",
+    "inDays_one": "In {{count}} day",
+    "inDays_other": "In {{count}} days",
+    "empty": "Nothing here yet",
+    "emptyBody": "New announcements and events will show up here."
+  },
+  "upgrade": {
+    "title": "Upgrade Details",
+    "current": "Current Package",
+    "raise": "Raise Upgrade Request",
+    "pay": "Pay {{amount}} more",
+    "submit": "Raise Request",
+    "submitted": "Upgrade request raised",
+    "note": "Pay the difference by UPI or at the office. The upgrade is applied once the company approves.",
+    "top": "You're on the highest package.",
+    "history": "Upgrade History",
+    "empty": "No upgrade requests yet",
+    "oldPkg": "Old Package",
+    "newPkg": "New Package",
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved"
+    }
+  },
+  "password": {
+    "title": "Change Password",
+    "subtitle": "Use it to sign in here and on the website.",
+    "oldPassword": "Old Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "hint": "At least {{min}} characters.",
+    "show": "Show password",
+    "hide": "Hide password",
+    "tip": "Tip to create a strong password: mix letters, numbers and a symbol such as @ or #. Avoid your name, mobile number or date of birth.",
+    "website": "Your user.shreeniwas.com login uses the same password, so it changes there too.",
+    "submit": "Change Password",
+    "changed": "Password changed",
+    "errors": {
+      "old_required": "Enter your old password.",
+      "too_short": "Use at least {{min}} characters.",
+      "too_long": "Keep it under 64 characters.",
+      "mismatch": "The two new passwords don’t match.",
+      "same_as_old": "Choose a password different from your old one.",
+      "wrong_old": "Old password is not correct.",
+      "invalid": "Please check this password."
+    }
+  },
+  "idCard": {
+    "title": "ID Card",
+    "heading": "Identity Card",
+    "name": "Name",
+    "memberId": "Member ID",
+    "mobile": "Mobile No.",
+    "address": "Address",
+    "city": "City",
+    "print": "Print",
+    "printHint": "Print it, or choose \"Save as PDF\" on the print screen to keep a copy on your phone."
+  }
+}

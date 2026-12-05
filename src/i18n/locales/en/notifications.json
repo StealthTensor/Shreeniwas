@@ -1,0 +1,40 @@
+{
+  "title": "Notifications",
+  "markAll": "Mark all read",
+  "empty": "You're all caught up",
+  "emptyBody": "New payouts, orders and account updates show up here.",
+  "groups": {
+    "new": "New",
+    "earlier": "Earlier"
+  },
+  "items": {
+    "payout_generated": {
+      "title": "Member Notification on transaction \"Undo/Confirm Payout\" by Admin",
+      "body": "Payout No. {{no}} has been generated for Daily Commission for period {{date}}."
+    },
+    "profile_updated": {
+      "title": "{{first}} Profile updated.",
+      "body": "{{name}} your profile has been updated successfully."
+    },
+    "order_delivered": {
+      "title": "Your order from Shreeniwas Innovations Private Limited has been delivered.",
+      "body": "Hello {{name}}, good news! Your order has been delivered. Order Number: {{orderId}}"
+    },
+    "order_shipped": {
+      "title": "Your order from Shreeniwas Innovations Private Limited has been shipped.",
+      "body": "Hello {{name}}, good news! Your order has been shipped. Order Number: {{orderId}}"
+    },
+    "package_upgraded": {
+      "title": "Package Upgradation.",
+      "body": "Your package upgradation from PACKAGE 1 to {{package}} has been confirmed on {{date}}. Your old package amount is {{oldAmount}} and new package amount is {{newAmount}}."
+    },
+    "registered": {
+      "title": "Member Notification on Registration",
+      "body": "Congratulations!! {{name}} You have successfully registered with us. ID: {{memberId}} Username: {{memberId}}"
+    },
+    "new_join": {
+      "title": "Member Notification on Sign Up",
+      "body": "{{name}} has been registered in your {{side}} leg."
+    }
+  }
+}

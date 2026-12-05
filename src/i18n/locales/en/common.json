@@ -1,0 +1,196 @@
+{
+  "appName": "Shreeniwas",
+  "nav": {
+    "label": "Main",
+    "home": "Dashboard",
+    "team": "My Network",
+    "wallet": "My Commission",
+    "shop": "Repurchase",
+    "account": "My Account"
+  },
+  "actions": {
+    "back": "Back",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "save": "Save",
+    "done": "Done",
+    "seeAll": "See all",
+    "retry": "Try again",
+    "close": "Close",
+    "copy": "Copy",
+    "copied": "Copied",
+    "share": "Share",
+    "goHome": "Go home",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "submit": "Submit",
+    "search": "Search",
+    "clear": "Clear"
+  },
+  "tx": {
+    "binary": "Binary income",
+    "matching": "Matching bonus",
+    "level": "Level income",
+    "repurchase": "Repurchase income",
+    "reward": "Rank reward"
+  },
+  "txStatus": {
+    "completed": "Completed",
+    "processing": "Processing",
+    "pending": "Pending",
+    "failed": "Failed"
+  },
+  "income": {
+    "binary": "Binary Income",
+    "matching": "Matching Income",
+    "level": "Level Income",
+    "repurchase": "Repurchase Income",
+    "reward": "Reward"
+  },
+  "rank": {
+    "starter": "Starter",
+    "bronze": "Bronze",
+    "silver": "Silver",
+    "gold": "Gold",
+    "diamond": "Diamond",
+    "crown": "Crown"
+  },
+  "status": {
+    "active": "Active",
+    "pending": "Pending",
+    "inactive": "Inactive"
+  },
+  "kycStatus": {
+    "verified": "Verified",
+    "pending": "Under review",
+    "rejected": "Rejected",
+    "not_submitted": "Not submitted"
+  },
+  "side": {
+    "left": "Left",
+    "right": "Right"
+  },
+  "period": {
+    "7d": "7D",
+    "30d": "30D",
+    "90d": "90D",
+    "1y": "1Y"
+  },
+  "periodLong": {
+    "7d": "last 7 days",
+    "30d": "last 30 days",
+    "90d": "last 90 days",
+    "1y": "last 12 months"
+  },
+  "metric": {
+    "count": "Members",
+    "pv": "PV",
+    "bv": "BV"
+  },
+  "units": {
+    "pv": "{{value}} PV",
+    "members_one": "{{count}} member",
+    "members_other": "{{count}} members"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "Auto"
+  },
+  "errors": {
+    "genericTitle": "Something went wrong",
+    "genericBody": "Please try again in a moment.",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "This page doesn't exist or was moved.",
+    "loadFailed": "Couldn't load. Check your connection."
+  },
+  "presenter": {
+    "resetDone": "Data reset"
+  },
+  "validation": {
+    "invalid": "Please check this value.",
+    "below_min": "Amount is below the minimum.",
+    "above_max": "Amount is above the limit.",
+    "above_balance": "Not enough balance.",
+    "name_short": "Name is too short.",
+    "name_invalid": "Use letters only.",
+    "phone_invalid": "Enter a 10-digit mobile number.",
+    "id_invalid": "Member ID looks like SI1234567.",
+    "subject_short": "Add a few more words.",
+    "subject_long": "Keep the subject short.",
+    "body_short": "Describe the issue in a sentence or two.",
+    "body_long": "Message is too long.",
+    "empty_cart": "Your cart is empty.",
+    "required": "This is required.",
+    "date_invalid": "Choose the day, month and year.",
+    "under_age": "Members must be 18 or older.",
+    "email_invalid": "Enter a valid email address.",
+    "address_short": "Enter the full address.",
+    "landmark_short": "Add a location or landmark.",
+    "pincode_invalid": "Enter a 6-digit PIN code.",
+    "too_short": "Use at least {{min}} characters.",
+    "too_long": "Keep it under 64 characters.",
+    "too_long_text": "This is too long.",
+    "mismatch": "The two passwords don’t match.",
+    "privacy_required": "Accept the Privacy Policy to register.",
+    "relation_required": "Choose the nominee's relation."
+  },
+  "feed": {
+    "nashik_meet": {
+      "title": "Nashik Leaders Meet",
+      "body": "Product training, recognition and Q&A with the founders. Bring two prospects."
+    },
+    "e20_launch": {
+      "title": "New E-20 formula is here",
+      "body": "Bio-Mileager E-20 is now tuned for E20 petrol. Same price, same BV."
+    },
+    "award_night": {
+      "title": "Pune Award Night",
+      "body": "Gold and above qualifiers will be recognised on stage."
+    },
+    "kyc_drive": {
+      "title": "KYC help desk this week",
+      "body": "Visit any office or open a ticket — payouts need verified KYC."
+    },
+    "new_lube": {
+      "title": "Bio-Lube 4T launched",
+      "body": "A new engine oil for two-wheelers. 15 BV per litre."
+    }
+  },
+  "menu": {
+    "open": "Open menu",
+    "title": "Menu",
+    "signUp": "Sign Up",
+    "memberInfo": "Member Info",
+    "kyc": "KYC Documents",
+    "password": "Change Password",
+    "orders": "Orders",
+    "invoices": "Invoices",
+    "treeView": "Tree View",
+    "myDownline": "My Downline",
+    "ledger": "Commission Ledger",
+    "tds": "TDS Details",
+    "offers": "Schemes & Offers",
+    "matching": "Matching Bonus",
+    "funds": "Fund Qualification",
+    "carry": "Binary Carry Forward",
+    "statement": "Account Statement",
+    "upgrade": "Upgrade Details",
+    "tickets": "Tickets",
+    "news": "News / Events",
+    "generation": "Generation Downline",
+    "idCard": "ID Card"
+  },
+  "photo": {
+    "add": "Add photo",
+    "change": "Change photo",
+    "remove": "Remove photo",
+    "saved": "Profile photo updated",
+    "tooBig": "That file isn't an image we can use."
+  },
+  "splash": {
+    "patented": "Patented worldwide",
+    "arai": "Tested by ARAI",
+    "app": "Member App"
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "title": "Repurchase",
+  "eyebrow": "Repurchase & earn BV",
+  "footnote": "Prices include GST. Free delivery across India.",
+  "categories": {
+    "label": "Product category",
+    "all": "All",
+    "petrol": "Petrol",
+    "diesel": "Diesel",
+    "combo": "Combos"
+  },
+  "categoryLong": {
+    "petrol": "Petrol additives",
+    "diesel": "Diesel additives",
+    "combo": "Combo packs"
+  },
+  "grid": {
+    "all": "All products",
+    "count_one": "{{count}} product",
+    "count_other": "{{count}} products",
+    "empty": "Nothing here yet",
+    "emptyBody": "No products in this category right now."
+  },
+  "featured": {
+    "label": "Featured product",
+    "badge": "Bestseller"
+  },
+  "rating": {
+    "label": "Rated {{rating}} out of 5",
+    "reviews_one": "{{formatted}} review",
+    "reviews_other": "{{formatted}} reviews"
+  },
+  "price": {
+    "mrp": "MRP",
+    "off": "{{pct}}% off",
+    "inclTaxes": "Inclusive of all taxes · Free delivery"
+  },
+  "stock": {
+    "in": "In stock",
+    "low_one": "Only {{count}} left — order soon",
+    "low_other": "Only {{count}} left — order soon",
+    "lowShort_one": "Only {{count}} left",
+    "lowShort_other": "Only {{count}} left",
+    "out": "Out of stock"
+  },
+  "control": {
+    "add": "Add",
+    "addNamed": "Add {{name}} to cart",
+    "qtyOf": "Quantity of {{name}}"
+  },
+  "stepper": {
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity",
+    "remove": "Remove from cart",
+    "max_one": "Maximum {{count}} per order",
+    "max_other": "Maximum {{count}} per order",
+    "maxHint_one": "You can order up to {{count}} at a time",
+    "maxHint_other": "You can order up to {{count}} at a time"
+  },
+  "cart": {
+    "title": "Cart",
+    "linkCount_one": "Cart, {{count}} item",
+    "linkCount_other": "Cart, {{count}} items",
+    "subtitle_one": "{{count}} item",
+    "subtitle_other": "{{count}} items",
+    "empty": "Your cart is empty",
+    "emptyBody": "Products you add will show up here.",
+    "browse": "Browse products",
+    "removed": "{{name}} removed",
+    "undo": "Undo",
+    "removeNamed": "Remove {{name}}",
+    "each": "{{price}} each",
+    "checkout": "Checkout",
+    "swipeHint": "Swipe left on an item to remove it",
+    "itemsLabel": "Items in your cart"
+  },
+  "miniCart": {
+    "aria_one": "View cart: {{count}} item, {{amount}}",
+    "aria_other": "View cart: {{count}} items, {{amount}}",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items",
+    "view": "View cart"
+  },
+  "orders": {
+    "title": "Orders",
+    "short": "Orders",
+    "subtitle": "Track deliveries and reorder in a tap.",
+    "aria": "Order {{id}}, {{status}}",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items",
+    "filter": {
+      "label": "Filter orders",
+      "all": "All",
+      "active": "Active",
+      "delivered": "Delivered"
+    },
+    "empty": "No orders yet",
+    "emptyBody": "Your orders will show up here once you place one.",
+    "emptyFiltered": {
+      "all": "No orders yet",
+      "active": "Nothing on the way right now",
+      "delivered": "No delivered orders yet"
+    }
+  },
+  "product": {
+    "title": "Product",
+    "notFound": "Product not found",
+    "notFoundBody": "It may have been taken out of the range.",
+    "certified": "Certified",
+    "bvLabel": "BV per unit",
+    "benefits": "Why members pick it",
+    "howTo": "How to use",
+    "more": "You may also like",
+    "goToCart": "Go to cart",
+    "addToCart": "Add to cart",
+    "inCart_one": "{{count}} in your cart",
+    "inCart_other": "{{count}} in your cart",
+    "freeDelivery": "Free delivery · arrives in 3–5 days",
+    "bvHint": "Repurchases earn BV, and repurchase income is worked out on BV. PV comes only from joining and upgrade packages."
+  },
+  "summary": {
+    "title": "Price details",
+    "mrp": "Price (MRP)",
+    "discount": "Discount",
+    "delivery": "Delivery",
+    "free": "Free",
+    "total": "Total",
+    "toPay": "To pay",
+    "paid": "Total paid",
+    "savings": "You save {{amount}}",
+    "bvEarn": "BV you'll earn on this order",
+    "bvEarned": "BV earned on this order"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "deliverTo": "Deliver to",
+    "eta": "Arrives in 3–5 days · free delivery",
+    "items_one": "Items ({{count}})",
+    "items_other": "Items ({{count}})",
+    "payment": "Payment method",
+    "upi": "UPI",
+    "upiSub": "Pay with any UPI app",
+    "place": "Place order · {{amount}}",
+    "upiNote": "Approve the payment in your UPI app.",
+    "emptyBody": "Add products to your cart to check out."
+  },
+  "success": {
+    "title": "Order placed",
+    "body": "We'll let you know as soon as it ships.",
+    "orderId": "Order ID",
+    "paid": "Amount",
+    "track": "Track order",
+    "continue": "Continue shopping",
+    "bvLabel": "BV credited"
+  },
+  "status": {
+    "placed": "Placed",
+    "packed": "Packed",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "return_requested": "Return requested",
+    "returned": "Returned"
+  },
+  "timeline": {
+    "placed": "Order placed",
+    "packed": "Packed",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "return_requested": "Return requested",
+    "returned": "Return completed"
+  },
+  "order": {
+    "title": "Order",
+    "notFound": "Order not found",
+    "notFoundBody": "Check the order ID, or see all your orders.",
+    "viewAll": "View all orders",
+    "arriving": "Arriving by {{date}}",
+    "deliveredOn": "Delivered on {{date}}",
+    "expected": "Expected {{date}}",
+    "pending": "Pending",
+    "currentStep": "current step",
+    "note": {
+      "return_requested": "Your return is being arranged.",
+      "returned": "This order was returned."
+    },
+    "items": "Items",
+    "payment": "Payment",
+    "paidUpi": "Paid by UPI",
+    "address": "Delivery address",
+    "reorder": "Reorder",
+    "reordered_one": "Added {{count}} item to your cart",
+    "reordered_other": "Added {{count}} items to your cart",
+    "needHelp": "Need help?",
+    "lineQty": "{{qty}} × {{price}}"
+  },
+  "products": {
+    "bm-e20": {
+      "tagline": "Ten handy 50 ml bottles for petrol bikes and scooters.",
+      "description": "A herbal fuel additive for E20 petrol. One small bottle suits a two-wheeler tank, so it is easy to carry and use at every fill for better mileage and pick-up."
+    },
+    "bm-enhancer": {
+      "tagline": "Two 250 ml bottles of the E-20 petrol additive.",
+      "description": "The same herbal E-20 formula in bigger bottles, suited to cars and autos with larger tanks. Helps mileage and pick-up and cuts exhaust smoke."
+    },
+    "e20-250x4": {
+      "tagline": "Four 250 ml bottles, for families with more than one petrol vehicle.",
+      "description": "A larger pack of the herbal E-20 petrol additive. Better value per bottle for households and small fleets that fill up often."
+    },
+    "e20-250x8": {
+      "tagline": "Eight 250 ml bottles, the biggest petrol pack.",
+      "description": "The herbal E-20 petrol additive in its largest pack, for taxi owners, fleets and members who stock up for customers."
+    },
+    "lube-4t": {
+      "tagline": "Five 100 ml bottles of Advance Diesel Additive.",
+      "description": "A herbal additive for diesel engines in handy 100 ml bottles. Helps mileage and pick-up and reduces black smoke in cars, pickups and tractors."
+    },
+    "bm-diesel": {
+      "tagline": "Two 250 ml bottles for diesel cars, tractors and pickups.",
+      "description": "The Advance Diesel formula in bigger bottles for larger tanks. Herbal-based, and safe for older engines and BS-VI models alike."
+    },
+    "diesel-250x4": {
+      "tagline": "Four 250 ml bottles of Advance Diesel Additive.",
+      "description": "A larger diesel pack for farms, transporters and families with more than one diesel vehicle, at a better price per bottle."
+    },
+    "diesel-250x8": {
+      "tagline": "Eight 250 ml bottles, the biggest diesel pack.",
+      "description": "The Advance Diesel Additive in its largest pack, for truck and tractor owners and fleets that fill up every day."
+    },
+    "coolant-ll": {
+      "tagline": "One E-20 petrol and one Advance Diesel bottle, 250 ml each.",
+      "description": "A two-bottle pair for homes with a petrol and a diesel vehicle. Each additive goes in its own fuel."
+    },
+    "duo-250-2x2": {
+      "tagline": "Two petrol and two diesel bottles, 250 ml each.",
+      "description": "A bigger mixed pack for homes and small businesses running both petrol and diesel vehicles."
+    },
+    "duo-4x4": {
+      "tagline": "Four petrol and four diesel bottles, 250 ml each.",
+      "description": "The largest mixed 250 ml pack, for fleets and members who keep both additives in stock."
+    },
+    "fs-cleaner": {
+      "tagline": "Ten 50 ml petrol bottles plus five 100 ml diesel bottles.",
+      "description": "Small bottles of both additives in one pack: the 50 ml petrol bottles suit two-wheelers, the 100 ml diesel bottles suit cars and tractors."
+    },
+    "mix-family": {
+      "tagline": "Petrol and diesel bottles in every size, 19 in all.",
+      "description": "Two 250 ml and ten 50 ml petrol bottles, plus two 250 ml and five 100 ml diesel bottles. One pack covers the whole family's bikes, cars and tractor."
+    }
+  },
+  "units": {
+    "bv": "{{value}} BV"
+  },
+  "family": {
+    "petrol": {
+      "benefits": {
+        "a": "Herbal-based formula, made for today's E20 petrol",
+        "b": "Better mileage and quicker pick-up with regular use",
+        "c": "Less smoke, and safe for every petrol engine"
+      },
+      "howTo": {
+        "a": "Add it to the tank just before you fill up, so it mixes with the fuel.",
+        "b": "Use the dose printed on the bottle for your tank size.",
+        "c": "Use it at every fill for steady results."
+      }
+    },
+    "diesel": {
+      "benefits": {
+        "a": "Herbal-based formula for diesel cars, SUVs, tractors and trucks",
+        "b": "Better mileage and stronger pick-up under load",
+        "c": "Less black smoke, and safe for old and BS-VI engines"
+      },
+      "howTo": {
+        "a": "Add it to the diesel tank just before you fill up.",
+        "b": "Use the dose printed on the bottle for your tank size.",
+        "c": "Use it at every fill for steady results."
+      }
+    },
+    "combo": {
+      "benefits": {
+        "a": "Petrol and diesel bottles in one order, for homes with both kinds of vehicle",
+        "b": "Better mileage, pick-up and less smoke in every vehicle",
+        "c": "Herbal-based, and safe for all petrol and diesel engines"
+      },
+      "howTo": {
+        "a": "Use petrol bottles only in petrol vehicles and diesel bottles only in diesel ones.",
+        "b": "Add the dose printed on each bottle just before you fill up.",
+        "c": "Keep the bottles capped, away from sunlight and children."
+      }
+    }
+  }
+}

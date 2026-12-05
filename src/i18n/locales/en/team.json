@@ -1,0 +1,333 @@
+{
+  "team": {
+    "title": "My Network",
+    "subtitle_one": "{{value}} member · {{paid}} paid",
+    "subtitle_other": "{{value}} members · {{paid}} paid"
+  },
+  "summary": {
+    "label": "My Downline Count",
+    "thisWeek_one": "+{{count}} joined this week",
+    "thisWeek_other": "+{{count}} joined this week",
+    "noneThisWeek": "No new joins this week",
+    "leftCount": "Left Count",
+    "rightCount": "Right Count",
+    "confirmLeft": "Confirm Left Count",
+    "confirmRight": "Confirm Right Count",
+    "totalCount": "Total Count",
+    "totalConfirm": "Total Confirm",
+    "unpaid": "Unpaid"
+  },
+  "legs": {
+    "title": "Leg balance",
+    "left": "Left leg",
+    "right": "Right leg",
+    "balanced": "Balanced",
+    "weakerLeft": "Left leg weaker",
+    "weakerRight": "Right leg weaker",
+    "barLabel": "Left leg {{left}} PV, right leg {{right}} PV",
+    "matchedKey": "Matched {{pv}}",
+    "carryKey": "Carry forward {{pv}}",
+    "tableCaption": "Left and right leg compared",
+    "metric": "Measure",
+    "rows": {
+      "members": "Members",
+      "active": "Active",
+      "carry": "Carry forward PV"
+    },
+    "tip": "Your {{side}} leg is {{pv}} PV behind, so matched PV stays at {{matched}} until it catches up.",
+    "tipNear": "Nearly even — your {{side}} leg is only {{pv}} PV behind, and every PV it adds lifts matched PV above {{matched}}.",
+    "tipEven": "Both legs are level at {{pv}} PV — new PV on either side now counts.",
+    "addTo": "Add a member on the {{side}}"
+  },
+  "explore": {
+    "label": "Team tools",
+    "tree": "Tree view",
+    "treeSub": "Left {{left}} · Right {{right}}",
+    "rank": "Rank",
+    "rankSub": "{{pct}}% of the way to {{rank}}",
+    "rankLabel": "{{pct}}% to {{rank}}",
+    "generationSub": "Sponsor line · Level-wise Count"
+  },
+  "invite": {
+    "title": "Grow your team",
+    "body": "Register someone yourself, or share your joining link — whoever joins with it is placed under you.",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "demoNote": "Anyone who joins with this link is placed under you.",
+    "add": "Add member",
+    "share": "Share joining link",
+    "shareShort": "Share link",
+    "shareTitle": "Join my Shreeniwas team",
+    "shareText": "Join my team on Shreeniwas. My member ID is {{id}}."
+  },
+  "share": {
+    "copyFailed": "Couldn't copy. Please try again.",
+    "copiedInstead": "Sharing isn't available here — copied instead."
+  },
+  "list": {
+    "title": "My Downline",
+    "results_one": "{{value}} member",
+    "results_other": "{{value}} members",
+    "searchLabel": "Search your downline",
+    "searchPlaceholder": "Name, member ID or city",
+    "sideLabel": "Leg",
+    "all": "All",
+    "filtersLabel": "Filter members",
+    "directs": "My Direct",
+    "level": "Level {{level}}",
+    "direct": "Direct",
+    "emptyTitle": "No members match",
+    "emptyBody": "Try another name or ID, or clear the filters.",
+    "clearFilters": "Clear filters",
+    "noTeamTitle": "No team yet",
+    "noTeamBody": "Add your first member to start building both legs.",
+    "doj": "DOJ",
+    "confirmDate": "Confirm Date",
+    "position": "Position {{side}}",
+    "sponsorId": "Sponsor {{id}}",
+    "upgraded": "Upgraded"
+  },
+  "tree": {
+    "title": "Tree View",
+    "you": "You",
+    "trail": "Tree path",
+    "canvasLabel": "Binary tree",
+    "viewingSelf_one": "Your team · {{value}} member below you",
+    "viewingSelf_other": "Your team · {{value}} members below you",
+    "viewing_one": "{{name}}'s team · {{value}} member",
+    "viewing_other": "{{name}}'s team · {{value}} members",
+    "focusLabel": "{{name}}, {{status}}. Show details",
+    "nodeLabel": "{{name}}, {{status}}. Show their team",
+    "openSpot": "Open spot",
+    "openSpotLegend": "Open spot",
+    "openLabel": "Open spot on the {{side}} of {{name}} — add a member here",
+    "more_one": "{{value}} more below",
+    "more_other": "{{value}} more below",
+    "moreLabel_one": "{{count}} more member below {{name}}",
+    "moreLabel_other": "{{count}} more members below {{name}}",
+    "below_one": "{{count}} member below",
+    "below_other": "{{count}} members below",
+    "legCounts": "{{left}} on the left, {{right}} on the right",
+    "legend": "Legend",
+    "hint": "Tap a member to see their team. Press and hold for details.",
+    "focusHere": "Focus here",
+    "viewProfile": "View profile",
+    "myProfile": "My profile",
+    "position": "Position",
+    "positionValue": "Level {{level}} · {{side}} leg",
+    "city": "City",
+    "joined": "Joined",
+    "stat": {
+      "pv": "PV",
+      "bv": "BV",
+      "left": "Left",
+      "right": "Right",
+      "below": "Below"
+    }
+  },
+  "member": {
+    "title": "Member",
+    "notFoundTitle": "Member not found",
+    "notFoundBody": "No one in your team has the ID {{id}}.",
+    "backToTeam": "Back to team",
+    "positionTitle": "Where they sit",
+    "chainLabel_one": "{{count}} level below you, in your {{side}} leg",
+    "chainLabel_other": "{{count}} levels below you, in your {{side}} leg",
+    "positionBody_one": "{{name}} sits directly below you, in your {{side}} leg.",
+    "positionBody_other": "{{name}} sits {{count}} levels below you, in your {{side}} leg.",
+    "showInTree": "Show in tree",
+    "sponsorYou": "You",
+    "sponsorUnknown": "Unknown member",
+    "copyId": "Copy member ID",
+    "stat": {
+      "pv": "PV",
+      "level": "Level",
+      "leg": "Position"
+    },
+    "rows": {
+      "city": "City",
+      "sponsor": "Sponsor",
+      "phone": "Mobile",
+      "status": "Status",
+      "joiningPackage": "Joining Package",
+      "currentPackage": "Current Package",
+      "doj": "DOJ",
+      "confirmDate": "Confirm Date"
+    },
+    "contact": "Contact",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "purchaseTitle": "Package and status",
+    "notConfirmed": "Not confirmed yet"
+  },
+  "join": {
+    "title": "Sign Up",
+    "packages": {
+      "starter-kit": {
+        "name": "E-20 Petrol 50 ml × 10",
+        "note": "A Bio-Mileager trial pack for one vehicle."
+      },
+      "business-kit": {
+        "name": "Advance Diesel 250 ml × 4",
+        "note": "Enough Bio-Mileager to show a few customers."
+      },
+      "pro-kit": {
+        "name": "E-20 Petrol + Diesel Mix",
+        "note": "Bulk Bio-Mileager stock to start retailing."
+      },
+      "package-1": {
+        "name": "PACKAGE 1",
+        "note": "The free package every member registers on, before buying a kit."
+      }
+    },
+    "success": {
+      "title": "{{name}} is registered!",
+      "body": "{{name}} is now in your team, on the {{side}} leg.",
+      "idLabel": "ID / Username",
+      "pending": "Unpaid",
+      "next": "They start on PACKAGE 1. PV is added when they buy a joining kit: 0.5, 1 or 2 PV.",
+      "shareTitle": "Your Shreeniwas member ID",
+      "shareText": "Welcome to the team, {{name}}! Your member ID is {{id}}.",
+      "another": "Add another",
+      "viewTeam": "View team"
+    },
+    "heading": "Register",
+    "register": "Register",
+    "sponsor": {
+      "title": "Sponsor Information",
+      "id": "Sponsor ID",
+      "idHint": "SI followed by 7 digits",
+      "name": "Sponsor Name",
+      "isYou": "{{name}} (you)",
+      "notFound": "No member has this ID",
+      "position": "Position",
+      "positions": {
+        "left": "Extreme Left",
+        "right": "Extreme Right"
+      },
+      "positionHint": "They go to the far end of this leg, below everyone already there.",
+      "legStats_one": "This leg: {{value}} member · {{pv}} PV",
+      "legStats_other": "This leg: {{value}} members · {{pv}} PV",
+      "change": "Change"
+    },
+    "personal": {
+      "title": "Your Personal Details",
+      "titleField": "Title",
+      "selectTitle": "Select Title",
+      "titles": {
+        "mr": "Mr.",
+        "mrs": "Mrs.",
+        "ms": "Ms.",
+        "dr": "Dr."
+      },
+      "gender": "Gender",
+      "genders": {
+        "male": "Male",
+        "female": "Female",
+        "transgender": "Transgender"
+      },
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "dob": "Date Of Birth",
+      "day": "Day",
+      "month": "Month",
+      "year": "Year",
+      "email": "Email",
+      "phone": "Phone",
+      "phoneHint": "Their login OTP goes here."
+    },
+    "address": {
+      "title": "Your Address",
+      "address": "Address",
+      "landmark": "Location / Landmark",
+      "pincode": "Zip / Postal Code",
+      "country": "Country",
+      "selectCountry": "Select Country",
+      "state": "State/Province",
+      "selectState": "Select State",
+      "city": "City",
+      "selectCity": "Select City"
+    },
+    "nominee": {
+      "title": "Nominee Details",
+      "name": "Nominee Name",
+      "dob": "Nominee DOB",
+      "relation": "Nominee Relation",
+      "selectRelation": "Select Relation"
+    },
+    "password": {
+      "title": "Your Password",
+      "password": "Password",
+      "confirm": "Confirm Password",
+      "hint": "At least {{min}} characters. They sign in with this.",
+      "show": "Show password",
+      "hide": "Hide password"
+    },
+    "privacy": {
+      "accept": "I Accept Privacy Policy",
+      "read": "(Read)",
+      "title": "Privacy Policy",
+      "body1": "The details on this form are used to create the member's account, check their KYC, pay commission to their bank account and deduct TDS as the law requires.",
+      "body2": "The full policy is published by Shreeniwas Innovations Pvt. Ltd. on its website."
+    }
+  },
+  "rank": {
+    "title": "Rank",
+    "hero": {
+      "left": "Left PV",
+      "right": "Right PV",
+      "matched": "Matched PV",
+      "next": "Next rank",
+      "ringLabel": "{{pct}}% of the way to the next rank",
+      "toRank": "to {{rank}}",
+      "top": "Top rank",
+      "topBody": "You've reached the highest rank.",
+      "toGo": "{{pv}} matched PV to go",
+      "of": "{{now}} of {{target}} matched PV",
+      "unlocks": "{{rank}} reward: {{reward}}"
+    },
+    "reward": {
+      "cash": "{{amount}} cash bonus",
+      "gadget": "Smartphone",
+      "trip": "Holiday trip",
+      "vehicle": "Car"
+    },
+    "explain": {
+      "title": "How matched PV works",
+      "chartLabel": "Left leg {{left}} PV, right leg {{right}} PV. Matched: {{matched}} PV.",
+      "matched": "Matched · {{pv}} PV",
+      "step1": "Every joining or upgrade package in a leg adds PV to that leg. Repurchases earn BV, not PV.",
+      "step2": "Only the smaller leg counts — right now that's your {{side}} leg, so you have {{pv}} matched PV.",
+      "step3": "Extra PV on the bigger leg isn't lost. It carries forward until the other leg catches up."
+    },
+    "ladder": {
+      "title": "Rank ladder",
+      "reached_one": "{{count}} of {{total}} reached",
+      "reached_other": "{{count}} of {{total}} reached",
+      "achieved": "Achieved",
+      "current": "Current",
+      "toGo": "{{pv}} PV to go",
+      "requires": "{{pv}} matched PV",
+      "start": "Starting rank",
+      "worth": "worth {{amount}}"
+    }
+  },
+  "payment": {
+    "paid": "Paid",
+    "unpaid": "Unpaid"
+  },
+  "generation": {
+    "title": "Generation Downline",
+    "subtitle": "Everyone in your sponsor line. Level 1 is the members you sponsored yourself, level 2 the members they sponsored, and so on.",
+    "downline": "Downline",
+    "confirmDownline": "Confirm Downline",
+    "unpaid": "Unpaid",
+    "levelWise": "Level-wise Count",
+    "level": "Level",
+    "totalCount": "Total Count",
+    "confirmedCount": "Confirmed Count",
+    "total": "Total",
+    "listLabel": "Members by generation level",
+    "groupCount": "{{total}} · {{confirmed}} confirmed"
+  }
+}

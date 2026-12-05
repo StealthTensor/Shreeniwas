@@ -1,0 +1,227 @@
+{
+  "menu": {
+    "title": "Commission reports",
+    "ledger": {
+      "title": "Commission Ledger",
+      "sub": "Every payout, with its statement",
+      "last30": "{{amount}} in the last 30 days"
+    },
+    "tds": {
+      "title": "TDS Details",
+      "sub": "TDS deducted on each payout"
+    },
+    "offers": {
+      "title": "Schemes & Offers",
+      "sub": "GOA TOUR and your progress"
+    },
+    "matching": {
+      "title": "Matching Bonus",
+      "sub": "Matched PV and income, day by day"
+    },
+    "funds": {
+      "title": "Fund Qualification",
+      "sub": "Fund bonus report"
+    },
+    "carry": {
+      "title": "Binary Carry Forward",
+      "sub": "Leftover PV for the next payout"
+    }
+  },
+  "range": {
+    "label": "Date range",
+    "7d": "7 days",
+    "30d": "30 days",
+    "all": "All"
+  },
+  "legs": {
+    "left": "Left",
+    "right": "Right"
+  },
+  "pv": "{{pv}} PV",
+  "showMore_one": "Show {{count}} more",
+  "showMore_other": "Show {{count}} more",
+  "payoutNo": "Payout No.{{no}}",
+  "remark": {
+    "daily": "Against Daily Commission",
+    "reward": "Against Rank Reward"
+  },
+  "cols": {
+    "srNo": "Sr. No.",
+    "payoutNo": "Company Payout No. (Remark)",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "totalIncome": "Total Income",
+    "totalDeduction": "Total Deduction",
+    "bf": "BF Amount",
+    "cf": "CF Amount",
+    "net": "Net Amount",
+    "viewStatement": "View Statement"
+  },
+  "ledger": {
+    "title": "Commission Ledger",
+    "subtitle": "One row per payout. Business today, payout tomorrow.",
+    "srNo": "Sr. No. {{n}}",
+    "count_one": "{{count}} payout",
+    "count_other": "{{count}} payouts",
+    "totals": "Totals (₹)",
+    "empty": "No payouts in this range",
+    "emptyBody": "Pick a longer date range to see older payouts."
+  },
+  "statement": {
+    "business": "Business of {{date}}",
+    "netCredited": "Net Amount paid to your bank",
+    "incomeLessDeduction": "{{income}} income − {{deduction}} deduction",
+    "pvRule": "1 matched PV = {{rate}}",
+    "pvRuleBody": "PV on your Left leg pairs with PV on your Right leg. Each pair is one matched PV and earns {{rate}}.",
+    "howTitle": "How this payout was calculated",
+    "pvTitle": "PV for the day",
+    "rowBf": "Brought forward",
+    "rowNew": "New PV",
+    "rowTotal": "Total",
+    "matched": "Matched PV",
+    "matchedHint": "Lesser of Left ({{left}}) and Right ({{right}})",
+    "times": "Rate per matched PV",
+    "matchingIncome": "Matching income",
+    "creditedAs": "Credited as {{types}}",
+    "totalIncome": "Total Income",
+    "tds": "TDS ({{rate}}%)",
+    "admin": "Admin charges ({{rate}}%)",
+    "net": "Net Amount",
+    "noMatch": "No matched PV this day: the other leg had no new PV to pair with.",
+    "cfTitle": "Carry forward to the next payout",
+    "cfBody": "PV left over on the stronger leg is not lost. It moves to the next payout and pairs with new PV on the other leg.",
+    "cfNone": "Both legs were fully matched, so nothing carries forward.",
+    "rewardTitle": "How this payout was calculated",
+    "rewardBody": "A rank reward paid in this payout run. TDS and admin charges apply as on daily commission.",
+    "details": "Payout details",
+    "notFound": "Payout not found",
+    "notFoundBody": "The link may be wrong, or this payout is older than your history.",
+    "backToLedger": "Back to Commission Ledger"
+  },
+  "tds": {
+    "title": "TDS Details",
+    "subtitle": "TDS deducted from each payout, by income type.",
+    "filterLabel": "Commission Wise",
+    "filter": {
+      "daily": "Daily Commission",
+      "reward": "Rank Reward",
+      "all": "All"
+    },
+    "payoutNumber": "Payout Number",
+    "fromDate": "From Date",
+    "toDate": "To Date",
+    "incomeType": "Income Type",
+    "gross": "Gross Income",
+    "tdsDeducted": "TDS Deducted",
+    "tdsPct": "TDS (%)",
+    "pct": "{{rate}}%",
+    "count_one": "{{count}} entry",
+    "count_other": "{{count}} entries",
+    "note": "TDS under Section 194H is deposited against your PAN and shows in your Form 26AS.",
+    "empty": "No TDS entries here",
+    "emptyBody": "Try another commission type."
+  },
+  "offers": {
+    "title": "Schemes & Offers",
+    "subtitle": "The running scheme and where you stand.",
+    "posterAlt": "GOA TOUR scheme poster",
+    "eyebrow": "Schemes & Offers",
+    "duration": "2 Nights · 3 Days",
+    "schemeName": "Scheme Name",
+    "name": "GOA TOUR",
+    "offerName": "Offer Name",
+    "offer": "Goa Tour, 2 Nights · 3 Days",
+    "basedOn": "Scheme Based on",
+    "basedOnValue": "PV",
+    "subType": "Sub Type",
+    "subTypeValue": "Downline",
+    "period": "Period",
+    "periodValue": "{{from}} – {{to}}",
+    "status": {
+      "active": "Active",
+      "upcoming": "Upcoming",
+      "closed": "Closed"
+    },
+    "daysLeft_one": "{{count}} day left",
+    "daysLeft_other": "{{count}} days left",
+    "yourPv": "Your PV in this period",
+    "rule": "Reach the target PV on both the Left and the Right leg within the period.",
+    "tier": {
+      "fresher": "Fresher",
+      "silver": "Silver",
+      "gold": "Gold"
+    },
+    "required": "Required",
+    "actual": "Actual",
+    "achievement": "Achievement",
+    "achievementValue": "{{value}}%",
+    "tierStatus": {
+      "achieved": "Achieved",
+      "pending": "Pending"
+    },
+    "needBoth": "{{left}} PV more on Left and {{right}} PV more on Right",
+    "needLeft": "{{left}} PV more on Left",
+    "needRight": "{{right}} PV more on Right",
+    "done": "Target reached on both legs",
+    "travel": "Travelling charges shall be borne by the achievers."
+  },
+  "matching": {
+    "title": "Matching Bonus",
+    "subtitle": "Matching Income Reconciliation Report",
+    "explainer": "Matched PV is the lesser of your Left and Right PV for the day. Each matched PV earns {{rate}}.",
+    "date": "Date",
+    "leftPv": "Left PV",
+    "rightPv": "Right PV",
+    "matchedPv": "Matched PV",
+    "rate": "Rate",
+    "rateValue": "{{rate}} / PV",
+    "income": "Income",
+    "totalMatched": "Total matched PV",
+    "totalIncome": "Total matching income",
+    "gross": "Amounts are before TDS and admin charges.",
+    "count_one": "{{count}} day",
+    "count_other": "{{count}} days",
+    "empty": "No matching income in this range",
+    "emptyBody": "Pick a longer date range."
+  },
+  "funds": {
+    "title": "Fund Qualification",
+    "subtitle": "Fund Qualification Report",
+    "filter": "Fund Bonus Name",
+    "all": "All",
+    "name": "Fund Bonus Name",
+    "period": "Period",
+    "empty": "No fund qualification yet",
+    "emptyBody": "No member has qualified for a fund bonus so far. When you qualify, the fund name and period will show here."
+  },
+  "carry": {
+    "title": "Binary Carry Forward",
+    "explainer": "Your effort is never wasted: PV left unmatched on the stronger leg carries forward to the next payout.",
+    "now": "Carry forward now",
+    "after": "After Payout No.{{no}}",
+    "bf": "BF",
+    "new": "New",
+    "total": "Total",
+    "cf": "CF",
+    "matched": "Matched {{pv}} PV",
+    "count_one": "{{count}} payout",
+    "count_other": "{{count}} payouts",
+    "empty": "No PV movement in this range",
+    "emptyBody": "Pick a longer date range."
+  },
+  "income": {
+    "label": "Income Received",
+    "since": "Net, since joining",
+    "last30": "{{amount}} in the last 30 days",
+    "hiddenHint": "Amounts hidden",
+    "show": "Show amounts",
+    "hide": "Hide amounts",
+    "ledger": "Commission Ledger",
+    "bank": "Bank Details",
+    "nextPayout": "Next payout {{date}} · to bank ••{{last4}}"
+  },
+  "recent": {
+    "title": "Recent Payouts",
+    "paid": "Paid to bank"
+  }
+}

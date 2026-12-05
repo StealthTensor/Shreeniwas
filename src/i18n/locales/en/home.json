@@ -1,0 +1,143 @@
+{
+  "greeting": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening"
+  },
+  "quick": {
+    "label": "Quick actions",
+    "join": "Sign Up",
+    "shop": "Repurchase",
+    "help": "Tickets",
+    "upgrade": "Upgrade Details"
+  },
+  "income": {
+    "title": "Income",
+    "periodLabel": "Income period",
+    "vsPrev": "vs previous period",
+    "chartLabel": "Income over the selected period",
+    "breakdown": "Last 30 days by type",
+    "viewAll": "Earnings"
+  },
+  "team": {
+    "title": "Team",
+    "viewTree": "Tree",
+    "left": "Left leg",
+    "right": "Right leg",
+    "active": "{{count}} active",
+    "joins": "Joins · last 14 days",
+    "thisWeek": "+{{count}} this week",
+    "weakLeg": "Grow your {{side}} leg — {{pv}} PV more to match.",
+    "balanced": "Both legs are balanced. Great work."
+  },
+  "rank": {
+    "title": "Next rank",
+    "progress": "{{now}} of {{target}} matched PV",
+    "reward": "Reward",
+    "rewardKind": {
+      "cash": "Cash {{amount}}",
+      "gadget": "Smartphone",
+      "trip": "International trip",
+      "vehicle": "Car fund"
+    },
+    "toGo": "{{pv}} PV to go"
+  },
+  "feed": {
+    "title": "From Shreeniwas",
+    "upcoming": "Upcoming",
+    "details": "Details"
+  },
+  "kycPending": "Complete KYC to receive payouts.",
+  "kycAction": "Complete",
+  "stats": {
+    "title": "Common Statistics",
+    "myStatus": "My Status",
+    "paidOn": "Paid {{date}}",
+    "kyc": "KYC Status",
+    "downline": "My Downline Count ({{count}})",
+    "total": "Total",
+    "paid": "Paid",
+    "unpaid": "Unpaid",
+    "income": "Income Received",
+    "rank": "Rank",
+    "award": "My Award Status",
+    "pendingOrder": "Pending Order",
+    "carryForward": "Binary Carry Forward",
+    "carryValue": "L {{left}} · R {{right}} PV"
+  },
+  "commission": {
+    "title": "My Commission",
+    "sub": "All types, since joining",
+    "total": "Total Income",
+    "ledger": "Commission Ledger"
+  },
+  "offer": {
+    "eyebrow": "Schemes & Offers",
+    "name": "Goa Tour",
+    "duration": "2 Nights · 3 Days",
+    "tier": {
+      "fresher": "Fresher",
+      "silver": "Silver",
+      "gold": "Gold"
+    },
+    "period": "Target period: {{from}} – {{to}}",
+    "you": "Your progress",
+    "toNext": "{{pv}} PV more for {{tier}}",
+    "travel": "Travelling charges are borne by achievers.",
+    "cta": "Got it",
+    "bothLegs": "PV · both legs"
+  },
+  "welcome": "Welcome",
+  "bizUpdated": "Business Last Updated on {{date}}",
+  "inr": "All amounts are in Indian Rupee (₹)",
+  "ads": {
+    "label": "Offers",
+    "slide": "Ad {{n}} of {{total}}",
+    "next": "Next",
+    "joining": {
+      "alt": "Shreeniwas Innovations Joining Package: ₹13,200, 2 PV. Repurchase Package: ₹11,400, 4,500 BV."
+    }
+  },
+  "payouts": {
+    "title": "Recent Payouts"
+  },
+  "sections": {
+    "periods": {
+      "today": "Today",
+      "week": "Week",
+      "month": "Month",
+      "year": "Year",
+      "all": "All Time"
+    },
+    "periodLabel": "Period",
+    "window": {
+      "today": "Today, since midnight",
+      "week": "Last 7 days",
+      "month": "Last 30 days",
+      "year": "Last 365 days",
+      "all": "Since you joined"
+    },
+    "member": {
+      "title": "Member Section",
+      "link": "My Downline",
+      "confirmed": "Confirmed",
+      "unconfirmed": "UnConfirmed",
+      "left": "Left",
+      "right": "Right",
+      "total": "Total",
+      "chart": "New members in my downline by leg, Confirmed and UnConfirmed",
+      "empty": "No one joined your downline in this period."
+    },
+    "order": {
+      "title": "Order Section",
+      "link": "My Orders",
+      "total": "Total Count",
+      "pending": "Pending",
+      "processing": "Processing",
+      "completed": "Completed",
+      "returns": "Return Request",
+      "chart": "My orders by status",
+      "empty": "No orders placed in this period."
+    }
+  }
+}
