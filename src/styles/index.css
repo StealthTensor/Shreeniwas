@@ -111,6 +111,15 @@
     0 2px 6px -2px rgb(37 83 9 / 0.25);
 }
 
+/* Desktop showcase: the framed app hides every scrollbar, as touch phones do. */
+html[data-framed],
+html[data-framed] * {
+  scrollbar-width: none;
+}
+html[data-framed] ::-webkit-scrollbar {
+  display: none;
+}
+
 @utility no-scrollbar {
   scrollbar-width: none;
   &::-webkit-scrollbar {

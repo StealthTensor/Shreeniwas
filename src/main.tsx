@@ -16,6 +16,9 @@ function wantsShowcase(): boolean {
   return !isFramed() && !Capacitor.isNativePlatform() && window.matchMedia('(min-width: 900px) and (min-height: 600px)').matches
 }
 
+// Inside the showcase phone the app scrolls like a handset: no desktop scrollbar gutter.
+if (isFramed()) document.documentElement.dataset.framed = ''
+
 if (wantsShowcase()) {
   void import('./showcase/showcase').then(({ Showcase }) => mount(<Showcase />))
 } else {
