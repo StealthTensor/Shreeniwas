@@ -1,0 +1,22 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+
+# Generated screenshots and build outputs
+shots
+undefined
+release/*.apk
+*.tsbuildinfo
+
+# Internal pitch material for the company's MD: contains (redacted) crops of the live member
+# portal and a map of it. Kept out of the public repository on purpose.
+pitch/
+docs/
+
+# Demo profile photo is a real person's picture: local builds (APK) only, never public.
+# Without it the app shows the member's initials.
+public/demo/
