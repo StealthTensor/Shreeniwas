@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Shreeniwas</string>
+    <string name="title_activity_main">Shreeniwas</string>
+    <string name="package_name">com.shreeniwas.member</string>
+    <string name="custom_url_scheme">com.shreeniwas.member</string>
+</resources>
